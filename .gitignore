@@ -1,0 +1,44 @@
+# WordPress Core Files
+/wp-admin/
+/wp-includes/
+/wp-*.php
+/xmlrpc.php
+/license.txt
+/readme.html
+
+# WordPress Config
+wp-config.php
+
+# Database
+*.sql
+*.sqlite
+
+# Uploads - có thể bỏ comment nếu muốn backup uploads
+# /wp-content/uploads/
+
+# Cache & Logs
+/wp-content/cache/
+/wp-content/backup-db/
+*.log
+
+# Plugin & Theme không cần thiết
+/wp-content/plugins/akismet/
+/wp-content/plugins/hello.php
+/wp-content/themes/twenty*/
+
+# OS & IDE Files
+.DS_Store
+Thumbs.db
+*.swp
+*.swo
+*~
+.vscode/
+.idea/
+
+# Node modules (nếu có)
+node_modules/
+npm-debug.log
+
+# Composer (nếu có)
+/vendor/
+composer.lock
